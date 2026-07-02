@@ -1,0 +1,844 @@
+# Copyright (C) 2026 Shawn Hills
+# This file is distributed under the GPL2.
+msgid ""
+msgstr ""
+"Project-Id-Version: SH Product Grid & List Widget 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sh-product-grid-"
+"list-widget\n"
+"Last-Translator: \n"
+"Language-Team: Chinese (China)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-29T19:34:29+00:00\n"
+"PO-Revision-Date: 2026-03-29 19:57+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: sh-product-grid-list-widget\n"
+"Language: zh-CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Loco-Version: 2.8.3; wp-6.9.4; php-8.3.30"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:801
+msgid "50% = Perfect Round Button (Industry Standard). 0% = Square Button."
+msgstr "50% = 完美圆形纽扣（行业标准）。0% = 方形纽扣。"
+
+#: includes/Assets_Manager.php:221
+msgctxt "[aria-label]"
+msgid "Product catalog grid"
+msgstr "产品目录网格"
+
+#: includes/Assets_Manager.php:226
+msgctxt "[aria-live]"
+msgid "Content is loading"
+msgstr "内容正在加载"
+
+#: includes/Assets_Manager.php:252
+msgctxt "[button]"
+msgid "Add to Cart"
+msgstr "添加到购物车"
+
+#: includes/Assets_Manager.php:257
+msgctxt "[button]"
+msgid "Load More"
+msgstr "加载更多"
+
+#: includes/Assets_Manager.php:262
+msgctxt "[button]"
+msgid "Quick View"
+msgstr "快速浏览"
+
+#: includes/Assets_Manager.php:218
+msgctxt "[button]"
+msgid "Retry"
+msgstr "重试"
+
+#: includes/Plugin.php:95
+msgctxt "[dependency]"
+msgid "Elementor must be installed and activated"
+msgstr "必须安装并激活 Elementor。"
+
+#: includes/Plugin.php:86
+msgctxt "[dependency]"
+msgid "WooCommerce must be installed and activated"
+msgstr "必须安装并激活 WooCommerce。"
+
+#: includes/Assets_Manager.php:233
+msgctxt "[error]"
+msgid "Network error. Check your connection."
+msgstr "网络错误。请检查您的网络连接。"
+
+#: includes/Assets_Manager.php:238
+msgctxt "[error]"
+msgid "Server error. Try again later."
+msgstr "服务器错误，请稍后再试。"
+
+#: includes/Assets_Manager.php:245
+msgctxt "[message]"
+msgid "No products found"
+msgstr "未找到产品"
+
+#: includes/Assets_Manager.php:269
+msgctxt "[message]"
+msgid "You've reached the end of the catalog"
+msgstr "您已浏览完所有商品。"
+
+#: includes/Assets_Manager.php:213
+msgctxt "[status]"
+msgid "Loading products..."
+msgstr "正在加载产品..."
+
+#. Description of the plugin
+#: sh-product-grid-list-widget.php
+msgid ""
+"A high-performance WordPress widget that renders product grids/lists with "
+"backend skeleton loading, smooth AJAX pagination, and optimized transitions "
+"for both grid and list layouts."
+msgstr ""
+"一款高性能 WordPress 小部件，可渲染产品网格/列表，支持后端骨架加载、流畅的 AJAX 分页，并针对网格和列表布局进行了优化过渡效果。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:567
+msgid "Active Tab Text Color"
+msgstr "活动标签页文本颜色"
+
+#: includes/AJAX_Controller.php:1095
+msgid "Add to cart"
+msgstr "添加到购物车"
+
+#: sh-product-grid-list-widget.php:144
+msgid "add to cart"
+msgstr "添加到购物车"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1018
+msgid "Add to Cart Button Style"
+msgstr "加入购物车按钮样式"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1224 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:708
+msgid "Advanced Settings"
+msgstr "高级设置"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:442 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:429
+msgid "AJAX Settings"
+msgstr "AJAX 设置"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1423 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1685 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:337
+msgid "All Categories"
+msgstr "所有类别"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:139
+msgid "all categories"
+msgstr "所有类别"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:394 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:382
+msgid "Any Stock Status"
+msgstr "库存状态"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:431 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:419
+msgid "Ascending"
+msgstr "上升"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:877 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:509
+msgid "Background Color"
+msgstr "背景颜色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:888 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:521
+msgid "Border"
+msgstr "边界"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:893 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:527
+msgid "Border Radius"
+msgstr "边界半径"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:904 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:539
+msgid "Box Shadow"
+msgstr "阴影框"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:815
+msgid "Button Arrow Color"
+msgstr "按钮箭头颜色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1051
+msgid "Button Background Color"
+msgstr "按钮背景颜色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:779
+msgid "Button Border"
+msgstr "按钮边框"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:785
+msgid "Button Border Radius"
+msgstr "按钮边框圆角"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1026
+msgid "Button Font Settings"
+msgstr "按钮字体设置"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1067
+msgid "Button Hover Background Color"
+msgstr "按钮悬停背景颜色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1083
+msgid "Button Hover Text Color"
+msgstr "按钮悬停文本颜色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:826
+msgid "Button Margin (Left/Right)"
+msgstr "按钮边距（左/右）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:809
+msgid "Button Shadow"
+msgstr "按钮阴影"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:729
+msgid "Button Size (W/H)"
+msgstr "纽扣尺寸（宽/高）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1038
+msgid "Button Text Color"
+msgstr "按钮文字颜色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1229 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:714
+msgid "Cache Duration (seconds)"
+msgstr "缓存持续时间（秒）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:137
+msgid "catalog"
+msgstr "目录"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:974
+msgid "Category Style"
+msgstr "类别样式"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:516
+msgid "Category Tabs Style"
+msgstr "类别标签样式"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:568
+msgid "Category Typography"
+msgstr "类别：排版"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:204 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:160
+msgid "Choose the display layout for products"
+msgstr "选择产品展示布局"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1110 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:593
+msgid "Column/Row Gap"
+msgstr "列/行间距"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:212 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:169
+msgid "Columns (Desktop)"
+msgstr "列（桌面）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:242 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:199
+msgid "Columns (Mobile)"
+msgstr "专栏（移动端）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:227 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:184
+msgid "Columns (Tablet)"
+msgstr "列（平板电脑）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:274 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:230
+msgid "Content Display"
+msgstr "内容显示"
+
+#: sh-product-grid-list-widget.php:146
+msgid "Could not load products. Please try again later."
+msgstr "无法加载产品。请稍后再试。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:408 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:396
+msgid "Date"
+msgstr "日期"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1246 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:731
+msgid "Debug Mode"
+msgstr "调试模式"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:430 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:418
+msgid "Descending"
+msgstr "下降"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:851
+msgid "Disabled Button Opacity"
+msgstr "禁用按钮透明度"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:844
+msgid "Distance between button and container edge"
+msgstr "按钮边缘与容器边缘之间的距离"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:447 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:435
+msgid "Enable AJAX Loading"
+msgstr "启用 AJAX 加载"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:489 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:477
+msgid "Enable Pagination"
+msgstr "启用分页"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:484
+msgid "Enable pagination to display more products by page navigation"
+msgstr "启用分页功能，以便通过页面导航显示更多产品。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:497
+msgid ""
+"Enable pagination to display more products by page navigation (works under "
+"each category tab)"
+msgstr "启用分页功能，通过页面导航显示更多产品（在每个类别标签页下均有效）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1262 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:747
+msgid "Enable Preview Data (Editor)"
+msgstr "启用预览数据（编辑器）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:922 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:950 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:978 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1001
+msgid "Font Settings"
+msgstr "字体设置"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:197 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:154
+msgid "Grid"
+msgstr "网格"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1104 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:586
+msgid "Grid Spacing"
+msgstr "网格间距"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:714
+msgid "Hide"
+msgstr "隐藏"
+
+#. Author URI of the plugin
+#: sh-product-grid-list-widget.php
+msgid "https://profiles.wordpress.org/shawnhills"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: sh-product-grid-list-widget.php
+msgid "https://profiles.wordpress.org/shawnhills/"
+msgstr ""
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:382 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:370
+msgid "In Stock Only"
+msgstr "仅售库存"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:580
+msgid "Inactive Tab Text Color"
+msgstr "非活动标签页文本颜色"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:352
+msgid "Include Categories"
+msgstr "包含类别"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:743
+msgid ""
+"Keep all values equal for perfect circle (MUST SAME W/H). Core fix for oval "
+"shape."
+msgstr "为保证圆的完美形状，所有数值必须相等（宽度和高度必须相同）。椭圆形状需进行核心修正。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:189 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:145
+msgid "Layout Settings"
+msgstr "布局设置"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1134 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:616
+msgid "Layout Specific Styles"
+msgstr "布局特定样式"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:194 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:151
+msgid "Layout Type"
+msgstr "布局类型"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:560
+msgid "Left/Right padding to prevent tab overlap with scroll buttons"
+msgstr "左右边距可防止标签页与滚动按钮重叠"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:198 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:155
+msgid "List"
+msgstr "列表"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1164 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:647
+msgid "List Item Padding"
+msgstr "列表项填充"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:442
+msgid "Load products asynchronously with skeleton screen transition"
+msgstr "使用骨架屏过渡效果异步加载产品"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:455
+msgid ""
+"Load products asynchronously with skeleton screen transition (works for tabs "
+"and pagination)"
+msgstr "使用骨架屏幕过渡效果异步加载产品（适用于标签页和分页）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:462 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:450
+msgid "Loading Animation"
+msgstr "加载动画"
+
+#: sh-product-grid-list-widget.php:143
+msgid "Loading Failed"
+msgstr "加载失败"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1761 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:926
+msgid "Loading product previews..."
+msgstr "正在加载产品预览……"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1745 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:916 
+#: sh-product-grid-list-widget.php:142
+msgid "Loading products..."
+msgstr "正在加载产品..."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:199 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:156
+msgid "Masonry"
+msgstr "石工"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1142 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:625
+msgid "Masonry Gutter"
+msgstr "砖石排水沟"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:264 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:220
+msgid "Maximum number of products to display per page"
+msgstr "每页显示的最大产品数量"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:416 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:404
+msgid "Menu Order"
+msgstr "菜单顺序"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:282 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:293 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:305 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:316 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:327 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:338 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:352 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:363 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:450 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:492 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:239 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:250 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:262 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:273 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:284 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:295 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:309 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:320 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:438 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:480
+msgid "No"
+msgstr "不"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:2173 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:1205
+msgid "No products found"
+msgstr "未找到产品"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:220 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:176
+msgid "Number of columns for desktop view (≥1024px)"
+msgstr "桌面视图（≥1024像素）的列数"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:250 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:206
+msgid "Number of columns for mobile view (≤767px)"
+msgstr "移动视图（≤767px）的列数"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:235 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:191
+msgid "Number of columns for tablet view (768px-1023px)"
+msgstr "平板电脑视图（768px-1023px）的列数"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1249 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1268
+msgid "Off"
+msgstr "离开"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1248 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1267
+msgid "On"
+msgstr "在"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:390 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:378
+msgid "On Backorder Only"
+msgstr "仅限预购"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:427 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:415
+msgid "Order"
+msgstr "命令"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:405 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:393
+msgid "Order By"
+msgstr "排序方式"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:386 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:374
+msgid "Out of Stock Only"
+msgstr "缺货"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:544
+msgid "Outer Container Padding (Prevent Overlap)"
+msgstr "外包装箱衬垫（防止重叠）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:537
+msgid "Padding for the scrollable tab container"
+msgstr "可滚动标签容器的内边距"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:140
+msgid "pagination"
+msgstr "分页"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:484 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:471
+msgid "Pagination Settings"
+msgstr "分页设置"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:411 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:399
+msgid "Popularity"
+msgstr "人气"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:410 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:398
+msgid "Price"
+msgstr "价格"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:946
+msgid "Price Style"
+msgstr "价格风格"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:561
+msgid "Price Typography"
+msgstr "价格字体"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:775
+msgid "Pro Version"
+msgstr "专业版"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1422 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1677
+msgid "Product Categories"
+msgstr "产品类别"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:257 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:214
+msgid "Products Per Page"
+msgstr "每页商品数量"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:374 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:330
+msgid "Query Settings"
+msgstr "查询设置"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:415 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:403
+msgid "Rating"
+msgstr "等级"
+
+#: sh-product-grid-list-widget.php:43
+msgid "requires Elementor plugin to be installed and activated!"
+msgstr "需要安装并激活 Elementor 插件！"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:703
+msgid "Scroll Buttons Settings"
+msgstr "滚动按钮设置"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1420 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1672
+msgid "Scroll Left"
+msgstr "向左滚动"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:689
+msgid "Scroll Navigation Buttons (Left/Right Arrows)"
+msgstr "滚动导航按钮（左/右箭头）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1421 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1704
+msgid "Scroll Right"
+msgstr "向右滚动"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:359
+msgid "Select product categories to include (leave empty for all)"
+msgstr "选择要包含的产品类别（留空则全部包含）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:668
+msgid "Set 0 for rectangle tabs, set positive value for rounded tabs"
+msgstr "矩形标签设置为 0，圆角标签设置为正值。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:648
+msgid ""
+"Set RIGHT value to add space between tabs (recommended: 4~8px). Top/Bottom "
+"set 0 for best display."
+msgstr "设置 RIGHT 值可增加制表符之间的间距（建议：4~8 像素）。Top/Bottom 设置为 0 可获得最佳显示效果。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:603
+msgid "SH Active Tab Background"
+msgstr "SH 活动标签背景"
+
+#. Plugin Name of the plugin
+#: sh-product-grid-list-widget.php sh-product-grid-list-widget.php:30 
+#: sh-product-grid-list-widget.php:42
+msgid "SH Product Grid & List Widget"
+msgstr "SH产品网格和列表小部件"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:872
+msgid "SH Products Card"
+msgstr "SH产品卡"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:750
+msgid "SH Scroll Button Background"
+msgstr "SH滚动按钮背景"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:764
+msgid "SH Scroll Button Hover Background"
+msgstr "SH滚动按钮悬停背景"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:593
+msgid "SH Tab Background"
+msgstr "SH标签背景"
+
+#. Author of the plugin
+#: sh-product-grid-list-widget.php
+msgid "Shawn Hills"
+msgstr "肖恩·希尔斯"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:994
+msgid "Short Description Style"
+msgstr "简短描述风格"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:575
+msgid "Short Description Typography"
+msgstr "简短描述 排版"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:713
+msgid "Show"
+msgstr "展示"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:360 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:317
+msgid "Show Add to Cart"
+msgstr "显示 加入购物车"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:302 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:259
+msgid "Show Category"
+msgstr "显示类别"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1254 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:738
+msgid "Show debug information (only visible to administrators)"
+msgstr "显示调试信息（仅管理员可见）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:279 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:236
+msgid "Show Image"
+msgstr "显示图片"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1272 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:756
+msgid "Show mock preview data in Elementor editor (no real product query)"
+msgstr "在 Elementor 编辑器中显示模拟预览数据（不包含实际产品查询）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:335 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:292
+msgid "Show Price"
+msgstr "显示价格"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:290 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:247
+msgid "Show Quickview"
+msgstr "显示快速预览"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:324 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:281
+msgid "Show Rating"
+msgstr "显示评分"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:711
+msgid "Show Scroll Buttons"
+msgstr "显示滚动按钮"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:346 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:303
+msgid "Show Short Description"
+msgstr "显示简短描述"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:313 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:270
+msgid "Show Title"
+msgstr "显示标题"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:100
+msgid "SHPGL Product Categories Tab"
+msgstr "SHPGL产品类别选项卡"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:503
+msgid "SHPGL Products Card"
+msgstr "SHPGL产品卡"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:68
+msgid "SHPGL Products Grid"
+msgstr "SHPGL产品网格"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:465 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:453
+msgid "Skeleton Screen"
+msgstr "骨架屏"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1182 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:666
+msgid "Spinner Color"
+msgstr "旋转颜色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:469 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:457
+msgid "Spinner Icon"
+msgstr "旋转图标"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1196 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:681
+msgid "Spinner Size (px)"
+msgstr "微调器大小（像素）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:379 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:367
+msgid "Stock Status"
+msgstr "库存状态"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:693
+msgid ""
+"Style for the round scroll buttons (ONLY SHOW ON PC, auto hidden on mobile)"
+msgstr "圆形滚动按钮样式（仅在电脑上显示，在移动设备上自动隐藏）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:676
+msgid "Tab Border"
+msgstr "标签边框"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:655
+msgid "Tab Border Radius"
+msgstr "标签页边框圆角"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:521
+msgid "Tab Container Padding"
+msgstr "标签容器内边距"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:616
+msgid "Tab Padding"
+msgstr "标签页边距"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:682
+msgid "Tab Typography"
+msgstr "标签排版"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:138
+msgid "tabs"
+msgstr "标签页"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:632
+msgid "Tabs Spacing (Margin Between Tabs)"
+msgstr "制表符间距（制表符之间的边距）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:930 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:958 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:982 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1005
+msgid "Text Color"
+msgstr "文本颜色"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:781
+msgid "This feature is available in the Pro version."
+msgstr "此功能仅在专业版中提供。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1238 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:722
+msgid "Time to cache product data (5-60 minutes) - improves performance"
+msgstr "缓存产品数据所需时间（5-60分钟）——提升性能"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:409 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:397
+msgid "Title"
+msgstr "标题"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:918
+msgid "Title Style"
+msgstr "标题样式"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:554
+msgid "Title Typography"
+msgstr "标题排版"
+
+#. translators: 1: Total number of products, 2: Current page number, 3: Total number of pages
+#. translators: 1: Total products count, 2: Current page number, 3: Total pages
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:2255 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:2584 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:1580
+#, php-format
+msgid "Total %1$d products · Page %2$d of %3$d"
+msgstr "总计 %1$d 件商品 · 第 %2$d 页，共 %3$d 页"
+
+#: sh-product-grid-list-widget.php:145
+msgid "Total {total_pages} pages / {total_items} products"
+msgstr ""
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:912 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:547
+msgid "Typography"
+msgstr "排版"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:281 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:292 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:304 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:315 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:326 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:337 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:351 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:362 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:449 
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:491 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:238 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:249 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:261 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:272 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:283 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:294 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:308 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:319 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:437 
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:479
+msgid "Yes"
+msgstr "是的"

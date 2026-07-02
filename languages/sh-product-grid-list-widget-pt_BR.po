@@ -1,0 +1,869 @@
+# Copyright (C) 2026 Shawn Hills
+# This file is distributed under the GPL2.
+msgid ""
+msgstr ""
+"Project-Id-Version: SH Product Grid & List Widget 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sh-product-grid-"
+"list-widget\n"
+"Last-Translator: \n"
+"Language-Team: Portuguese (Brazil)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-29T19:34:29+00:00\n"
+"PO-Revision-Date: 2026-03-29 19:52+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: sh-product-grid-list-widget\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.8.3; wp-6.9.4; php-8.3.30"
+
+#. Plugin Name of the plugin
+#: sh-product-grid-list-widget.php sh-product-grid-list-widget.php:30
+#: sh-product-grid-list-widget.php:42
+msgid "SH Product Grid & List Widget"
+msgstr "Widget de grade e lista de produtos SH"
+
+#. Plugin URI of the plugin
+#: sh-product-grid-list-widget.php
+msgid "https://profiles.wordpress.org/shawnhills/"
+msgstr ""
+
+#. Description of the plugin
+#: sh-product-grid-list-widget.php
+msgid ""
+"A high-performance WordPress widget that renders product grids/lists with "
+"backend skeleton loading, smooth AJAX pagination, and optimized transitions "
+"for both grid and list layouts."
+msgstr ""
+"Um widget WordPress de alto desempenho que renderiza grades/listas de "
+"produtos com carregamento de esqueleto no backend, paginação AJAX suave e "
+"transições otimizadas para layouts de grade e lista."
+
+#. Author of the plugin
+#: sh-product-grid-list-widget.php
+msgid "Shawn Hills"
+msgstr "Shawn Hills"
+
+#. Author URI of the plugin
+#: sh-product-grid-list-widget.php
+msgid "https://profiles.wordpress.org/shawnhills"
+msgstr ""
+
+#: includes/AJAX_Controller.php:1095
+msgid "Add to cart"
+msgstr "Adicionar ao carrinho"
+
+#: includes/Assets_Manager.php:213
+msgctxt "[status]"
+msgid "Loading products..."
+msgstr "Carregando produtos..."
+
+#: includes/Assets_Manager.php:218
+msgctxt "[button]"
+msgid "Retry"
+msgstr "Tentar novamente"
+
+#: includes/Assets_Manager.php:221
+msgctxt "[aria-label]"
+msgid "Product catalog grid"
+msgstr "Grade do catálogo de produtos"
+
+#: includes/Assets_Manager.php:226
+msgctxt "[aria-live]"
+msgid "Content is loading"
+msgstr "O conteúdo está sendo carregado."
+
+#: includes/Assets_Manager.php:233
+msgctxt "[error]"
+msgid "Network error. Check your connection."
+msgstr "Erro de rede. Verifique sua conexão."
+
+#: includes/Assets_Manager.php:238
+msgctxt "[error]"
+msgid "Server error. Try again later."
+msgstr "Erro no servidor. Tente novamente mais tarde."
+
+#: includes/Assets_Manager.php:245
+msgctxt "[message]"
+msgid "No products found"
+msgstr "Nenhum produto encontrado"
+
+#: includes/Assets_Manager.php:252
+msgctxt "[button]"
+msgid "Add to Cart"
+msgstr "adicionar ao carrinho"
+
+#: includes/Assets_Manager.php:257
+msgctxt "[button]"
+msgid "Load More"
+msgstr "Carregar mais"
+
+#: includes/Assets_Manager.php:262
+msgctxt "[button]"
+msgid "Quick View"
+msgstr "Visão geral rápida"
+
+#: includes/Assets_Manager.php:269
+msgctxt "[message]"
+msgid "You've reached the end of the catalog"
+msgstr "Você chegou ao final do catálogo."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:100
+msgid "SHPGL Product Categories Tab"
+msgstr "Aba de categorias de produtos SHPGL"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:137
+msgid "catalog"
+msgstr "catálogo"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:138
+msgid "tabs"
+msgstr "abas"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:139
+msgid "all categories"
+msgstr "todas as categorias"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:140
+msgid "pagination"
+msgstr "paginação"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:189
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:145
+msgid "Layout Settings"
+msgstr "Configurações de layout"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:194
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:151
+msgid "Layout Type"
+msgstr "Tipo de layout"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:197
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:154
+msgid "Grid"
+msgstr "Grade"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:198
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:155
+msgid "List"
+msgstr "Lista"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:199
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:156
+msgid "Masonry"
+msgstr "Alvenaria"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:204
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:160
+msgid "Choose the display layout for products"
+msgstr "Escolha o layout de exibição dos produtos"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:212
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:169
+msgid "Columns (Desktop)"
+msgstr "Colunas (Desktop)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:220
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:176
+msgid "Number of columns for desktop view (≥1024px)"
+msgstr "Número de colunas para visualização em desktop (≥1024px)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:227
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:184
+msgid "Columns (Tablet)"
+msgstr "Colunas (Tablet)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:235
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:191
+msgid "Number of columns for tablet view (768px-1023px)"
+msgstr "Número de colunas para visualização em tablet (768px-1023px)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:242
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:199
+msgid "Columns (Mobile)"
+msgstr "Colunas (Celular)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:250
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:206
+msgid "Number of columns for mobile view (≤767px)"
+msgstr "Número de colunas para visualização em dispositivos móveis (≤767px)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:257
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:214
+msgid "Products Per Page"
+msgstr "Produtos por página"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:264
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:220
+msgid "Maximum number of products to display per page"
+msgstr "Número máximo de produtos a exibir por página"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:274
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:230
+msgid "Content Display"
+msgstr "Exibição de conteúdo"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:279
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:236
+msgid "Show Image"
+msgstr "Mostrar imagem"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:281
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:292
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:304
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:315
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:326
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:337
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:351
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:362
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:449
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:491
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:238
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:249
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:261
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:272
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:283
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:294
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:308
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:319
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:437
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:479
+msgid "Yes"
+msgstr "Sim"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:282
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:293
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:305
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:316
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:327
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:338
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:352
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:363
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:450
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:492
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:239
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:250
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:262
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:273
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:284
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:295
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:309
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:320
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:438
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:480
+msgid "No"
+msgstr "Não"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:290
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:247
+msgid "Show Quickview"
+msgstr "Exibir visualização rápida"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:302
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:259
+msgid "Show Category"
+msgstr "Mostrar categoria"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:313
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:270
+msgid "Show Title"
+msgstr "Mostrar título"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:324
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:281
+msgid "Show Rating"
+msgstr "Mostrar classificação"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:335
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:292
+msgid "Show Price"
+msgstr "Mostrar preço"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:346
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:303
+msgid "Show Short Description"
+msgstr "Mostrar breve descrição"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:360
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:317
+msgid "Show Add to Cart"
+msgstr "Mostrar Adicionar ao carrinho"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:374
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:330
+msgid "Query Settings"
+msgstr "Configurações de consulta"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:379
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:367
+msgid "Stock Status"
+msgstr "Status do estoque"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:382
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:370
+msgid "In Stock Only"
+msgstr "Somente em estoque"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:386
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:374
+msgid "Out of Stock Only"
+msgstr "Produto fora de estoque"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:390
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:378
+msgid "On Backorder Only"
+msgstr "Somente sob encomenda"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:394
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:382
+msgid "Any Stock Status"
+msgstr "Qualquer status de estoque"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:405
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:393
+msgid "Order By"
+msgstr "Ordenar por"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:408
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:396
+msgid "Date"
+msgstr "Data"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:409
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:397
+msgid "Title"
+msgstr "Título"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:410
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:398
+msgid "Price"
+msgstr "Preço"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:411
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:399
+msgid "Popularity"
+msgstr "Popularidade"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:415
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:403
+msgid "Rating"
+msgstr "Avaliação"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:416
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:404
+msgid "Menu Order"
+msgstr "Pedido do Menu"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:427
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:415
+msgid "Order"
+msgstr "Ordem"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:430
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:418
+msgid "Descending"
+msgstr "Descendente"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:431
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:419
+msgid "Ascending"
+msgstr "Ascendente"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:442
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:429
+msgid "AJAX Settings"
+msgstr "Configurações AJAX"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:447
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:435
+msgid "Enable AJAX Loading"
+msgstr "Habilitar carregamento AJAX"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:455
+msgid ""
+"Load products asynchronously with skeleton screen transition (works for tabs "
+"and pagination)"
+msgstr ""
+"Carregar produtos de forma assíncrona com transição de tela esquelética "
+"(funciona para abas e paginação)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:462
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:450
+msgid "Loading Animation"
+msgstr "Animação de carregamento"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:465
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:453
+msgid "Skeleton Screen"
+msgstr "Tela de esqueleto"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:469
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:457
+msgid "Spinner Icon"
+msgstr "Ícone giratório"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:484
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:471
+msgid "Pagination Settings"
+msgstr "Configurações de paginação"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:489
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:477
+msgid "Enable Pagination"
+msgstr "Ativar paginação"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:497
+msgid ""
+"Enable pagination to display more products by page navigation (works under "
+"each category tab)"
+msgstr ""
+"Ative a paginação para exibir mais produtos navegando pelas páginas "
+"(funciona em cada aba de categoria)."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:516
+msgid "Category Tabs Style"
+msgstr "Estilo de abas de categoria"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:521
+msgid "Tab Container Padding"
+msgstr "Espaçamento do contêiner de abas"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:537
+msgid "Padding for the scrollable tab container"
+msgstr "Espaçamento para o contêiner de abas roláveis"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:544
+msgid "Outer Container Padding (Prevent Overlap)"
+msgstr "Acolchoamento da embalagem externa (evita sobreposição)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:560
+msgid "Left/Right padding to prevent tab overlap with scroll buttons"
+msgstr ""
+"Espaçamento lateral à esquerda/direita para evitar sobreposição de abas com "
+"botões de rolagem."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:567
+msgid "Active Tab Text Color"
+msgstr "Cor do texto da guia ativa"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:580
+msgid "Inactive Tab Text Color"
+msgstr "Cor do texto da guia inativa"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:593
+msgid "SH Tab Background"
+msgstr "Fundo da guia SH"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:603
+msgid "SH Active Tab Background"
+msgstr "Plano de fundo da guia ativa SH"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:616
+msgid "Tab Padding"
+msgstr "Espaçamento entre abas"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:632
+msgid "Tabs Spacing (Margin Between Tabs)"
+msgstr "Espaçamento entre tabulações (margem entre tabulações)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:648
+msgid ""
+"Set RIGHT value to add space between tabs (recommended: 4~8px). Top/Bottom "
+"set 0 for best display."
+msgstr ""
+"Defina o valor de RIGHT para adicionar espaço entre as abas (recomendado: 4 "
+"a 8 px). Defina Top/Bottom como 0 para melhor visualização."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:655
+msgid "Tab Border Radius"
+msgstr "Raio da borda da aba"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:668
+msgid "Set 0 for rectangle tabs, set positive value for rounded tabs"
+msgstr ""
+"Defina 0 para abas retangulares e um valor positivo para abas arredondadas."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:676
+msgid "Tab Border"
+msgstr "Borda da aba"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:682
+msgid "Tab Typography"
+msgstr "Tipografia de Tabulação"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:689
+msgid "Scroll Navigation Buttons (Left/Right Arrows)"
+msgstr "Botões de navegação por rolagem (setas esquerda/direita)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:693
+msgid ""
+"Style for the round scroll buttons (ONLY SHOW ON PC, auto hidden on mobile)"
+msgstr ""
+"Estilo para os botões de rolagem redondos (VISÍVEL APENAS EM PC, oculto "
+"automaticamente em dispositivos móveis)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:703
+msgid "Scroll Buttons Settings"
+msgstr "Configurações dos botões de rolagem"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:711
+msgid "Show Scroll Buttons"
+msgstr "Mostrar botões de rolagem"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:713
+msgid "Show"
+msgstr "Mostrar"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:714
+msgid "Hide"
+msgstr "Esconder"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:729
+msgid "Button Size (W/H)"
+msgstr "Tamanho do botão (L/A)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:743
+msgid ""
+"Keep all values equal for perfect circle (MUST SAME W/H). Core fix for oval "
+"shape."
+msgstr ""
+"Mantenha todos os valores iguais para um círculo perfeito (LARGURA/ALTURA "
+"DEVEM SER IGUAIS). Ajuste o núcleo para formato oval."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:750
+msgid "SH Scroll Button Background"
+msgstr "Fundo do botão de rolagem SH"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:764
+msgid "SH Scroll Button Hover Background"
+msgstr "Botão de rolagem SH com fundo ao passar o mouse"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:779
+msgid "Button Border"
+msgstr "Borda de botões"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:785
+msgid "Button Border Radius"
+msgstr "Raio da borda do botão"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:801
+msgid "50% = Perfect Round Button (Industry Standard). 0% = Square Button."
+msgstr ""
+"50% = Botão perfeitamente redondo (padrão da indústria). 0% = Botão quadrado."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:809
+msgid "Button Shadow"
+msgstr "Sombra do botão"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:815
+msgid "Button Arrow Color"
+msgstr "Cor da seta do botão"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:826
+msgid "Button Margin (Left/Right)"
+msgstr "Margem do botão (esquerda/direita)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:844
+msgid "Distance between button and container edge"
+msgstr "Distância entre o botão e a borda do recipiente"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:851
+msgid "Disabled Button Opacity"
+msgstr "Opacidade do botão desativado"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:872
+msgid "SH Products Card"
+msgstr "Cartão de Produtos SH"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:877
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:509
+msgid "Background Color"
+msgstr "Cor de fundo"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:888
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:521
+msgid "Border"
+msgstr "Fronteira"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:893
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:527
+msgid "Border Radius"
+msgstr "Raio da borda"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:904
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:539
+msgid "Box Shadow"
+msgstr "Sombra de caixa"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:912
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:547
+msgid "Typography"
+msgstr "Tipografia"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:918
+msgid "Title Style"
+msgstr "Estilo do título"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:922
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:950
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:978
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1001
+msgid "Font Settings"
+msgstr "Configurações de fonte"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:930
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:958
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:982
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1005
+msgid "Text Color"
+msgstr "Cor do texto"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:946
+msgid "Price Style"
+msgstr "Preço Estilo"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:974
+msgid "Category Style"
+msgstr "Estilo da categoria"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:994
+msgid "Short Description Style"
+msgstr "Descrição curta do estilo"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1018
+msgid "Add to Cart Button Style"
+msgstr "Estilo do botão Adicionar ao Carrinho"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1026
+msgid "Button Font Settings"
+msgstr "Configurações de fonte do botão"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1038
+msgid "Button Text Color"
+msgstr "Cor do texto do botão"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1051
+msgid "Button Background Color"
+msgstr "Cor de fundo do botão"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1067
+msgid "Button Hover Background Color"
+msgstr "Cor de fundo ao passar o mouse sobre o botão"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1083
+msgid "Button Hover Text Color"
+msgstr "Cor do texto ao passar o cursor sobre o botão"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1104
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:586
+msgid "Grid Spacing"
+msgstr "Espaçamento da grade"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1110
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:593
+msgid "Column/Row Gap"
+msgstr "Espaço entre colunas/linhas"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1134
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:616
+msgid "Layout Specific Styles"
+msgstr "Estilos específicos de layout"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1142
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:625
+msgid "Masonry Gutter"
+msgstr "Calha de alvenaria"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1164
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:647
+msgid "List Item Padding"
+msgstr "Espaçamento entre itens da lista"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1182
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:666
+msgid "Spinner Color"
+msgstr "Cores do Spinner"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1196
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:681
+msgid "Spinner Size (px)"
+msgstr "Tamanho do spinner (px)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1224
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:708
+msgid "Advanced Settings"
+msgstr "Configurações avançadas"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1229
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:714
+msgid "Cache Duration (seconds)"
+msgstr "Duração do cache (segundos)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1238
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:722
+msgid "Time to cache product data (5-60 minutes) - improves performance"
+msgstr ""
+"Tempo para armazenar em cache os dados do produto (5 a 60 minutos) - melhora "
+"o desempenho."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1246
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:731
+msgid "Debug Mode"
+msgstr "Modo de depuração"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1248
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1267
+msgid "On"
+msgstr "Sobre"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1249
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1268
+msgid "Off"
+msgstr "Desligado"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1254
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:738
+msgid "Show debug information (only visible to administrators)"
+msgstr "Exibir informações de depuração (visíveis apenas para administradores)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1262
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:747
+msgid "Enable Preview Data (Editor)"
+msgstr "Ativar dados de pré-visualização (Editor)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1272
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:756
+msgid "Show mock preview data in Elementor editor (no real product query)"
+msgstr ""
+"Exibir dados de pré-visualização simulados no editor Elementor (sem consulta "
+"de produto real)"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1420
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1672
+msgid "Scroll Left"
+msgstr "Deslize para a esquerda"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1421
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1704
+msgid "Scroll Right"
+msgstr "Deslize para a direita"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1422
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1677
+msgid "Product Categories"
+msgstr "Categorias de produtos"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1423
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1685
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:337
+msgid "All Categories"
+msgstr "Todas as categorias"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1745
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:916
+#: sh-product-grid-list-widget.php:142
+msgid "Loading products..."
+msgstr "Carregando produtos..."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1761
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:926
+msgid "Loading product previews..."
+msgstr "Carregando prévias dos produtos..."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:2173
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:1205
+msgid "No products found"
+msgstr "Nenhum produto encontrado"
+
+#. translators: 1: Total number of products, 2: Current page number, 3: Total number of pages
+#. translators: 1: Total products count, 2: Current page number, 3: Total pages
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:2255
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:2584
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:1580
+#, php-format
+msgid "Total %1$d products · Page %2$d of %3$d"
+msgstr "Total de %1$d produtos · Página %2$d de %3$d"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:68
+msgid "SHPGL Products Grid"
+msgstr "Grade de Produtos SHPGL"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:352
+msgid "Include Categories"
+msgstr "Incluir categorias"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:359
+msgid "Select product categories to include (leave empty for all)"
+msgstr ""
+"Selecione as categorias de produtos que deseja incluir (deixe em branco para "
+"todas)."
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:442
+msgid "Load products asynchronously with skeleton screen transition"
+msgstr ""
+"Carregar produtos de forma assíncrona com transição de tela de esqueleto"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:484
+msgid "Enable pagination to display more products by page navigation"
+msgstr ""
+"Ative a paginação para exibir mais produtos por meio da navegação entre "
+"páginas."
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:503
+msgid "SHPGL Products Card"
+msgstr "Cartão de Produtos SHPGL"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:554
+msgid "Title Typography"
+msgstr "Tipografia do título"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:561
+msgid "Price Typography"
+msgstr "Tipografia de preços"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:568
+msgid "Category Typography"
+msgstr "Tipografia de categoria"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:575
+msgid "Short Description Typography"
+msgstr "Descrição resumida da tipografia"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:775
+msgid "Pro Version"
+msgstr "Versão Pro"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:781
+msgid "This feature is available in the Pro version."
+msgstr "Essa funcionalidade está disponível na versão Pro."
+
+#: includes/Plugin.php:86
+msgctxt "[dependency]"
+msgid "WooCommerce must be installed and activated"
+msgstr "O WooCommerce precisa estar instalado e ativado."
+
+#: includes/Plugin.php:95
+msgctxt "[dependency]"
+msgid "Elementor must be installed and activated"
+msgstr "O Elementor precisa estar instalado e ativado."
+
+#: sh-product-grid-list-widget.php:43
+msgid "requires Elementor plugin to be installed and activated!"
+msgstr "Requer que o plugin Elementor esteja instalado e ativado!"
+
+#: sh-product-grid-list-widget.php:143
+msgid "Loading Failed"
+msgstr "Falha ao carregar"
+
+#: sh-product-grid-list-widget.php:144
+msgid "add to cart"
+msgstr "adicionar ao carrinho"
+
+#: sh-product-grid-list-widget.php:145
+msgid "Total {total_pages} pages / {total_items} products"
+msgstr ""
+
+#: sh-product-grid-list-widget.php:146
+msgid "Could not load products. Please try again later."
+msgstr "Não foi possível carregar os produtos. Tente novamente mais tarde."

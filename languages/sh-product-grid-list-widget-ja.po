@@ -1,0 +1,845 @@
+# Copyright (C) 2026 Shawn Hills
+# This file is distributed under the GPL2.
+msgid ""
+msgstr ""
+"Project-Id-Version: SH Product Grid & List Widget 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sh-product-grid-"
+"list-widget\n"
+"Last-Translator: \n"
+"Language-Team: Japanese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-29T19:34:29+00:00\n"
+"PO-Revision-Date: 2026-03-29 20:01+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: sh-product-grid-list-widget\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Loco-Version: 2.8.3; wp-6.9.4; php-8.3.30"
+
+#. Plugin Name of the plugin
+#: sh-product-grid-list-widget.php sh-product-grid-list-widget.php:30
+#: sh-product-grid-list-widget.php:42
+msgid "SH Product Grid & List Widget"
+msgstr "SH製品グリッド＆リストウィジェット"
+
+#. Plugin URI of the plugin
+#: sh-product-grid-list-widget.php
+msgid "https://profiles.wordpress.org/shawnhills/"
+msgstr ""
+
+#. Description of the plugin
+#: sh-product-grid-list-widget.php
+msgid ""
+"A high-performance WordPress widget that renders product grids/lists with "
+"backend skeleton loading, smooth AJAX pagination, and optimized transitions "
+"for both grid and list layouts."
+msgstr ""
+"バックエンドのスケルトン読み込み、スムーズなAJAXページネーション、グリッドとリストレイアウトの両方に最適化されたトランジションを備えた、高性能なWordPressウィジェットです。"
+
+#. Author of the plugin
+#: sh-product-grid-list-widget.php
+msgid "Shawn Hills"
+msgstr "ショーン・ヒルズ"
+
+#. Author URI of the plugin
+#: sh-product-grid-list-widget.php
+msgid "https://profiles.wordpress.org/shawnhills"
+msgstr ""
+
+#: includes/AJAX_Controller.php:1095
+msgid "Add to cart"
+msgstr "カートに追加"
+
+#: includes/Assets_Manager.php:213
+msgctxt "[status]"
+msgid "Loading products..."
+msgstr "商品を読み込んでいます..."
+
+#: includes/Assets_Manager.php:218
+msgctxt "[button]"
+msgid "Retry"
+msgstr "リトライ"
+
+#: includes/Assets_Manager.php:221
+msgctxt "[aria-label]"
+msgid "Product catalog grid"
+msgstr "製品カタログ一覧"
+
+#: includes/Assets_Manager.php:226
+msgctxt "[aria-live]"
+msgid "Content is loading"
+msgstr "コンテンツを読み込んでいます"
+
+#: includes/Assets_Manager.php:233
+msgctxt "[error]"
+msgid "Network error. Check your connection."
+msgstr "ネットワークエラーが発生しました。接続状況を確認してください。"
+
+#: includes/Assets_Manager.php:238
+msgctxt "[error]"
+msgid "Server error. Try again later."
+msgstr "サーバーエラーが発生しました。しばらくしてからもう一度お試しください。"
+
+#: includes/Assets_Manager.php:245
+msgctxt "[message]"
+msgid "No products found"
+msgstr "商品が見つかりませんでした"
+
+#: includes/Assets_Manager.php:252
+msgctxt "[button]"
+msgid "Add to Cart"
+msgstr "カートに追加"
+
+#: includes/Assets_Manager.php:257
+msgctxt "[button]"
+msgid "Load More"
+msgstr "もっと読み込む"
+
+#: includes/Assets_Manager.php:262
+msgctxt "[button]"
+msgid "Quick View"
+msgstr "クイックビュー"
+
+#: includes/Assets_Manager.php:269
+msgctxt "[message]"
+msgid "You've reached the end of the catalog"
+msgstr "カタログの最後に到達しました"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:100
+msgid "SHPGL Product Categories Tab"
+msgstr "SHPGL製品カテゴリタブ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:137
+msgid "catalog"
+msgstr "カタログ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:138
+msgid "tabs"
+msgstr "タブ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:139
+msgid "all categories"
+msgstr "すべてのカテゴリ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:140
+msgid "pagination"
+msgstr "ページネーション"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:189
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:145
+msgid "Layout Settings"
+msgstr "レイアウト設定"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:194
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:151
+msgid "Layout Type"
+msgstr "レイアウトタイプ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:197
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:154
+msgid "Grid"
+msgstr "グリッド"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:198
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:155
+msgid "List"
+msgstr "リスト"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:199
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:156
+msgid "Masonry"
+msgstr "石積み"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:204
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:160
+msgid "Choose the display layout for products"
+msgstr "商品の表示レイアウトを選択してください"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:212
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:169
+msgid "Columns (Desktop)"
+msgstr "列表示（デスクトップ版）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:220
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:176
+msgid "Number of columns for desktop view (≥1024px)"
+msgstr "デスクトップ表示時の列数（1024ピクセル以上）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:227
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:184
+msgid "Columns (Tablet)"
+msgstr "コラム（タブレット）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:235
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:191
+msgid "Number of columns for tablet view (768px-1023px)"
+msgstr "タブレット表示時の列数（768px～1023px）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:242
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:199
+msgid "Columns (Mobile)"
+msgstr "コラム（モバイル版）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:250
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:206
+msgid "Number of columns for mobile view (≤767px)"
+msgstr "モバイル表示時の列数（767ピクセル以下）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:257
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:214
+msgid "Products Per Page"
+msgstr "1ページあたりの商品数"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:264
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:220
+msgid "Maximum number of products to display per page"
+msgstr "1ページあたりに表示できる商品の最大数"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:274
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:230
+msgid "Content Display"
+msgstr "コンテンツ表示"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:279
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:236
+msgid "Show Image"
+msgstr "画像を表示"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:281
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:292
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:304
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:315
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:326
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:337
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:351
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:362
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:449
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:491
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:238
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:249
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:261
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:272
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:283
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:294
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:308
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:319
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:437
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:479
+msgid "Yes"
+msgstr "はい"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:282
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:293
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:305
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:316
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:327
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:338
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:352
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:363
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:450
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:492
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:239
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:250
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:262
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:273
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:284
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:295
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:309
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:320
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:438
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:480
+msgid "No"
+msgstr "いいえ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:290
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:247
+msgid "Show Quickview"
+msgstr "クイックビューを表示"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:302
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:259
+msgid "Show Category"
+msgstr "カテゴリーを表示"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:313
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:270
+msgid "Show Title"
+msgstr "タイトルを表示"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:324
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:281
+msgid "Show Rating"
+msgstr "評価を表示"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:335
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:292
+msgid "Show Price"
+msgstr "価格を表示"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:346
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:303
+msgid "Show Short Description"
+msgstr "短い説明を表示"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:360
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:317
+msgid "Show Add to Cart"
+msgstr "カートに追加する"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:374
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:330
+msgid "Query Settings"
+msgstr "クエリ設定"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:379
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:367
+msgid "Stock Status"
+msgstr "在庫状況"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:382
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:370
+msgid "In Stock Only"
+msgstr "在庫限り"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:386
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:374
+msgid "Out of Stock Only"
+msgstr "在庫切れのみ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:390
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:378
+msgid "On Backorder Only"
+msgstr "予約注文のみ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:394
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:382
+msgid "Any Stock Status"
+msgstr "在庫状況"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:405
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:393
+msgid "Order By"
+msgstr "並べ替え順"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:408
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:396
+msgid "Date"
+msgstr "日付"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:409
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:397
+msgid "Title"
+msgstr "タイトル"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:410
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:398
+msgid "Price"
+msgstr "価格"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:411
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:399
+msgid "Popularity"
+msgstr "人気"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:415
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:403
+msgid "Rating"
+msgstr "評価"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:416
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:404
+msgid "Menu Order"
+msgstr "メニューの注文"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:427
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:415
+msgid "Order"
+msgstr "注文"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:430
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:418
+msgid "Descending"
+msgstr "下降"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:431
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:419
+msgid "Ascending"
+msgstr "上昇"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:442
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:429
+msgid "AJAX Settings"
+msgstr "AJAX設定"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:447
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:435
+msgid "Enable AJAX Loading"
+msgstr "AJAX読み込みを有効にする"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:455
+msgid ""
+"Load products asynchronously with skeleton screen transition (works for tabs "
+"and pagination)"
+msgstr "スケルトン画面遷移を使用して商品を非同期で読み込む（タブとページネーションに対応）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:462
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:450
+msgid "Loading Animation"
+msgstr "アニメーションの読み込み"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:465
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:453
+msgid "Skeleton Screen"
+msgstr "スケルトンスクリーン"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:469
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:457
+msgid "Spinner Icon"
+msgstr "スピナーアイコン"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:484
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:471
+msgid "Pagination Settings"
+msgstr "ページネーション設定"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:489
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:477
+msgid "Enable Pagination"
+msgstr "ページネーションを有効にする"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:497
+msgid ""
+"Enable pagination to display more products by page navigation (works under "
+"each category tab)"
+msgstr "ページネーションを有効にすると、ページナビゲーションによってより多くの商品を表示できます（各カテゴリタブで機能します）。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:516
+msgid "Category Tabs Style"
+msgstr "カテゴリタブスタイル"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:521
+msgid "Tab Container Padding"
+msgstr "タブコンテナのパディング"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:537
+msgid "Padding for the scrollable tab container"
+msgstr "スクロール可能なタブコンテナのパディング"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:544
+msgid "Outer Container Padding (Prevent Overlap)"
+msgstr "外装容器の緩衝材（重なり防止）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:560
+msgid "Left/Right padding to prevent tab overlap with scroll buttons"
+msgstr "タブとスクロールボタンの重なりを防ぐための左右のパディング"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:567
+msgid "Active Tab Text Color"
+msgstr "アクティブタブのテキストカラー"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:580
+msgid "Inactive Tab Text Color"
+msgstr "非アクティブなタブのテキストの色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:593
+msgid "SH Tab Background"
+msgstr "SHタブの背景"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:603
+msgid "SH Active Tab Background"
+msgstr "SH アクティブタブの背景"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:616
+msgid "Tab Padding"
+msgstr "タブのパディング"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:632
+msgid "Tabs Spacing (Margin Between Tabs)"
+msgstr "タブ間隔（タブ間の余白）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:648
+msgid ""
+"Set RIGHT value to add space between tabs (recommended: 4~8px). Top/Bottom "
+"set 0 for best display."
+msgstr ""
+"タブ間にスペースを追加するには、RIGHTの値を設定します（推奨：4～8ピクセル）。最適な表示にするには、Top/Bottomを0に設定してください。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:655
+msgid "Tab Border Radius"
+msgstr "タブの境界線の半径"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:668
+msgid "Set 0 for rectangle tabs, set positive value for rounded tabs"
+msgstr "長方形のタブの場合は0を、丸みを帯びたタブの場合は正の値を設定してください。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:676
+msgid "Tab Border"
+msgstr "タブの枠線"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:682
+msgid "Tab Typography"
+msgstr "タブのタイポグラフィ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:689
+msgid "Scroll Navigation Buttons (Left/Right Arrows)"
+msgstr "スクロールナビゲーションボタン（左/右矢印）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:693
+msgid ""
+"Style for the round scroll buttons (ONLY SHOW ON PC, auto hidden on mobile)"
+msgstr "丸型スクロールボタンのスタイル（PCでのみ表示、モバイルでは自動的に非表示）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:703
+msgid "Scroll Buttons Settings"
+msgstr "スクロールボタンの設定"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:711
+msgid "Show Scroll Buttons"
+msgstr "スクロールボタンを表示する"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:713
+msgid "Show"
+msgstr "見せる"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:714
+msgid "Hide"
+msgstr "隠れる"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:729
+msgid "Button Size (W/H)"
+msgstr "ボタンサイズ（幅／高さ）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:743
+msgid ""
+"Keep all values equal for perfect circle (MUST SAME W/H). Core fix for oval "
+"shape."
+msgstr "完全な円にするには、すべての値を同じにしてください（幅と高さが必ず同じである必要があります）。楕円形にするには、コアを修正してください。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:750
+msgid "SH Scroll Button Background"
+msgstr "SHスクロールボタンの背景"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:764
+msgid "SH Scroll Button Hover Background"
+msgstr "SHスクロールボタンホバー背景"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:779
+msgid "Button Border"
+msgstr "ボタンの枠線"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:785
+msgid "Button Border Radius"
+msgstr "ボタンの枠線の半径"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:801
+msgid "50% = Perfect Round Button (Industry Standard). 0% = Square Button."
+msgstr "50% = 完全な円形ボタン（業界標準）。0% = 四角形ボタン。"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:809
+msgid "Button Shadow"
+msgstr "ボタンシャドウ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:815
+msgid "Button Arrow Color"
+msgstr "ボタン矢印の色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:826
+msgid "Button Margin (Left/Right)"
+msgstr "ボタンの余白（左／右）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:844
+msgid "Distance between button and container edge"
+msgstr "ボタンとコンテナの端の間の距離"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:851
+msgid "Disabled Button Opacity"
+msgstr "無効化されたボタンの不透明度"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:872
+msgid "SH Products Card"
+msgstr "SH製品カード"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:877
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:509
+msgid "Background Color"
+msgstr "背景色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:888
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:521
+msgid "Border"
+msgstr "国境"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:893
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:527
+msgid "Border Radius"
+msgstr "境界半径"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:904
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:539
+msgid "Box Shadow"
+msgstr "ボックスシャドウ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:912
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:547
+msgid "Typography"
+msgstr "タイポグラフィ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:918
+msgid "Title Style"
+msgstr "タイトルスタイル"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:922
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:950
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:978
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1001
+msgid "Font Settings"
+msgstr "フォント設定"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:930
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:958
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:982
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1005
+msgid "Text Color"
+msgstr "テキストの色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:946
+msgid "Price Style"
+msgstr "価格スタイル"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:974
+msgid "Category Style"
+msgstr "カテゴリースタイル"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:994
+msgid "Short Description Style"
+msgstr "短い説明スタイル"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1018
+msgid "Add to Cart Button Style"
+msgstr "カートに追加ボタンのスタイル"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1026
+msgid "Button Font Settings"
+msgstr "ボタンのフォント設定"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1038
+msgid "Button Text Color"
+msgstr "ボタンのテキストの色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1051
+msgid "Button Background Color"
+msgstr "ボタンの背景色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1067
+msgid "Button Hover Background Color"
+msgstr "ボタンホバー時の背景色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1083
+msgid "Button Hover Text Color"
+msgstr "ボタンホバー時のテキストの色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1104
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:586
+msgid "Grid Spacing"
+msgstr "グリッド間隔"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1110
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:593
+msgid "Column/Row Gap"
+msgstr "列/行の間隔"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1134
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:616
+msgid "Layout Specific Styles"
+msgstr "レイアウト固有のスタイル"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1142
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:625
+msgid "Masonry Gutter"
+msgstr "石造りの雨樋"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1164
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:647
+msgid "List Item Padding"
+msgstr "リストアイテムのパディング"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1182
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:666
+msgid "Spinner Color"
+msgstr "スピナーの色"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1196
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:681
+msgid "Spinner Size (px)"
+msgstr "スピナーサイズ（ピクセル）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1224
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:708
+msgid "Advanced Settings"
+msgstr "詳細設定"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1229
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:714
+msgid "Cache Duration (seconds)"
+msgstr "キャッシュの有効期間（秒）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1238
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:722
+msgid "Time to cache product data (5-60 minutes) - improves performance"
+msgstr "製品データのキャッシュにかかる時間（5～60分） - パフォーマンスが向上します"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1246
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:731
+msgid "Debug Mode"
+msgstr "デバッグモード"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1248
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1267
+msgid "On"
+msgstr "の上"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1249
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1268
+msgid "Off"
+msgstr "オフ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1254
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:738
+msgid "Show debug information (only visible to administrators)"
+msgstr "デバッグ情報を表示する（管理者のみ表示可能）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1262
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:747
+msgid "Enable Preview Data (Editor)"
+msgstr "プレビューデータを有効にする（エディター）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1272
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:756
+msgid "Show mock preview data in Elementor editor (no real product query)"
+msgstr "Elementorエディターで模擬プレビューデータを表示する（実際の製品クエリは使用しない）"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1420
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1672
+msgid "Scroll Left"
+msgstr "左にスクロール"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1421
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1704
+msgid "Scroll Right"
+msgstr "右にスクロール"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1422
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1677
+msgid "Product Categories"
+msgstr "製品カテゴリ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1423
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1685
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:337
+msgid "All Categories"
+msgstr "すべてのカテゴリ"
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1745
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:916
+#: sh-product-grid-list-widget.php:142
+msgid "Loading products..."
+msgstr "商品を読み込んでいます..."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:1761
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:926
+msgid "Loading product previews..."
+msgstr "商品プレビューを読み込んでいます..."
+
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:2173
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:1205
+msgid "No products found"
+msgstr "商品が見つかりませんでした"
+
+#. translators: 1: Total number of products, 2: Current page number, 3: Total number of pages
+#. translators: 1: Total products count, 2: Current page number, 3: Total pages
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:2255
+#: includes/Elementor/Widgets/Product_Categories_Widget.php:2584
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:1580
+#, php-format
+msgid "Total %1$d products · Page %2$d of %3$d"
+msgstr "合計%1$d個の商品 · %2$dページ / %3$dページ"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:68
+msgid "SHPGL Products Grid"
+msgstr "SHPGL製品グリッド"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:352
+msgid "Include Categories"
+msgstr "カテゴリを含める"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:359
+msgid "Select product categories to include (leave empty for all)"
+msgstr "含める製品カテゴリを選択してください（すべて含める場合は空欄のままにしてください）"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:442
+msgid "Load products asynchronously with skeleton screen transition"
+msgstr "スケルトン画面遷移を使用して製品を非同期でロードします"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:484
+msgid "Enable pagination to display more products by page navigation"
+msgstr "ページネーションを有効にして、ページナビゲーションでより多くの商品を表示しましょう。"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:503
+msgid "SHPGL Products Card"
+msgstr "SHPGL製品カード"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:554
+msgid "Title Typography"
+msgstr "タイトルタイポグラフィ"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:561
+msgid "Price Typography"
+msgstr "価格のタイポグラフィ"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:568
+msgid "Category Typography"
+msgstr "カテゴリ：タイポグラフィ"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:575
+msgid "Short Description Typography"
+msgstr "短い説明 タイポグラフィ"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:775
+msgid "Pro Version"
+msgstr "プロ版"
+
+#: includes/Elementor/Widgets/Product_Grid_Widget.php:781
+msgid "This feature is available in the Pro version."
+msgstr "この機能はPro版でご利用いただけます。"
+
+#: includes/Plugin.php:86
+msgctxt "[dependency]"
+msgid "WooCommerce must be installed and activated"
+msgstr "WooCommerceをインストールして有効化する必要があります"
+
+#: includes/Plugin.php:95
+msgctxt "[dependency]"
+msgid "Elementor must be installed and activated"
+msgstr "Elementorをインストールして有効化する必要があります"
+
+#: sh-product-grid-list-widget.php:43
+msgid "requires Elementor plugin to be installed and activated!"
+msgstr "Elementorプラグインがインストールされ、有効化されている必要があります！"
+
+#: sh-product-grid-list-widget.php:143
+msgid "Loading Failed"
+msgstr "読み込みに失敗しました"
+
+#: sh-product-grid-list-widget.php:144
+msgid "add to cart"
+msgstr "カートに追加"
+
+#: sh-product-grid-list-widget.php:145
+msgid "Total {total_pages} pages / {total_items} products"
+msgstr ""
+
+#: sh-product-grid-list-widget.php:146
+msgid "Could not load products. Please try again later."
+msgstr "商品の読み込みに失敗しました。しばらくしてからもう一度お試しください。"
